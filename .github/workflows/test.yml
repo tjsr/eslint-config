@@ -16,6 +16,6 @@ jobs:
           cache: npm
       - name: Use latest npm
         run: npm install --global npm@latest
-      - run: npm ci
+      - run: npm ci --strict-peer-deps
       - run: npm install --no-save --package-lock=false --strict-peer-deps @eslint/js@latest
       - run: npm test
