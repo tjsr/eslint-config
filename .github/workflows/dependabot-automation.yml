@@ -38,3 +38,4 @@ jobs:
           workflows: '[".github/workflows/test.yml",".github/workflows/dependabot-policy-test.yml"]'
           # An existing automation token also lets merges trigger downstream push workflows.
           token: ${{ secrets.TJSR_AUTOMATION_TOKEN || github.token }}
+          rebase-token: ${{ secrets.TJSR_DEPENDABOT_REBASE_TOKEN }}
