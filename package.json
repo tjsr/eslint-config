@@ -28,18 +28,18 @@
   "dependencies": {
     "@stylistic/eslint-plugin": "^6.1.0",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-config-google": "^0.14.0",
     "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-import-x": "^4.19.0",
+    "eslint-plugin-import-x": "^4.20.1",
     "globals": "^17.15.0",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "prettier-plugin-sort-members": "0.2.6",
     "typescript-eslint": "^8.75.0"
   },
   "peerDependencies": {
     "@eslint/js": "^9.39.1",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "prettier": "^3.6.2"
   },
   "overrides": {
@@ -50,7 +50,7 @@
     "file-entry-cache": "^9.0.0"
   },
   "devDependencies": {
-    "eslint-plugin-jsdoc": "^65.7.5"
+    "eslint-plugin-jsdoc": "^65.8.2"
   },
   "bin": {
     "tjsr-prettier": "prettier-cli.mjs"
