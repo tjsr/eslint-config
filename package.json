@@ -50,7 +50,7 @@
     "file-entry-cache": "^9.0.0"
   },
   "devDependencies": {
-    "eslint-plugin-jsdoc": "^65.8.8"
+    "eslint-plugin-jsdoc": "^65.9.0"
   },
   "bin": {
     "tjsr-prettier": "prettier-cli.mjs"
