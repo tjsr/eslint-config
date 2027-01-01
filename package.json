@@ -26,8 +26,8 @@
   },
   "homepage": "https://github.com/tjsr/eslint-config#readme",
   "dependencies": {
-    "@stylistic/eslint-plugin": "^6.1.1",
-    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@stylistic/eslint-plugin": "^6.1.2",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
     "eslint": "^10.17.0",
     "eslint-config-google": "^0.14.0",
     "eslint-config-prettier": "^10.2.0",
@@ -35,7 +35,7 @@
     "globals": "^17.15.1",
     "prettier": "3.10.3",
     "prettier-plugin-sort-members": "0.2.6",
-    "typescript-eslint": "^8.77.0"
+    "typescript-eslint": "^8.79.0"
   },
   "peerDependencies": {
     "@eslint/js": "^9.39.1",
